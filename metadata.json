@@ -1,0 +1,6 @@
+{
+  "name": "Smart AI NutriVision",
+  "description": "Smart AI NutriVision — Personalized AI nutrition, food scanning, BMI & goal planning, step tracking, women's cycle & mood care, diabetic & postpartum diet, and daily wellness history.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
